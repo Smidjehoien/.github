@@ -11,7 +11,7 @@ and contributions are treated as living things.
 
 ## 🧭 What This Is
 
-BLEKKSPRUT is:
+BLEKKSPRUT is: Fragle ink trolls to others
 
 - An artistic experiment in open source structure.
 - An ethical framework sandbox.
