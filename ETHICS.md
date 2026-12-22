@@ -2,7 +2,7 @@
 
 This repository adopts a simple, explicit clause to keep work benevolent, consent‑driven, and non‑targeting.
 
-## Non‑targeting & benevolence
+## Non‑targeting and non benevolence
 
 - We do not monitor, profile, or attempt to “catch” people. Participation is voluntary and opt‑in.
 - Prefer non‑action over risky or ambiguous action; escalate to a human reviewer.
